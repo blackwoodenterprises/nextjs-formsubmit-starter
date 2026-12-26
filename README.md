@@ -33,7 +33,7 @@ In the form's settings on FormSubmit, add your domain (and `localhost` for devel
 - [AJAX form submission with fetch](https://formsubmit.app/docs/ajax-javascript)
 - [More examples for every framework](https://github.com/blackwoodenterprises/formsubmit-examples)
 
-FormSubmit's free plan includes 1 form and 15 submissions a month with email notifications. [Pricing](https://formsubmit.app/pricing).
+FormSubmit's free plan includes 1 form and 50 submissions a month, with every integration and file uploads. [Pricing](https://formsubmit.app/pricing).
 
 ## License
 
